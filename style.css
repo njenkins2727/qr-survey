@@ -1,0 +1,50 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: #111;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.container {
+  position: relative;
+  width: 800px;  /* You’ll tweak this later */
+  height: 800px;
+}
+
+.qr {
+  width: 200px;
+  height: 200px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.answer {
+  position: absolute;
+  color: white;
+  font-size: 16px;
+  max-width: 200px;
+  padding: 5px 10px;
+  border-radius: 8px;
+  text-align: left;
+  white-space: pre-line; /* preserves line breaks */
+  transition: left 1s ease, top 1s ease, opacity 1s ease; /* smooth move & fade */
+  opacity: 0; /* start invisible, fade in */
+}
+
+
+.title {
+  position: absolute;
+  top: 200px; /* distance from top of container */
+  left: 50%;
+  transform: translateX(-50%);
+  color: white;
+  font-size: 36px;
+  font-family: sans-serif;
+  text-align: center;
+  pointer-events: none; /* prevents blocking QR clicks if needed */
+}
